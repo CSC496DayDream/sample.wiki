@@ -1,1 +1,1 @@
-1/29/2017- First meeting.  Setup up github repository.  Decided team name. 
+1/29/2017- We had our first meeting.  We setup up github repository.  Decided team name.  Discussed when we can meet and overall direction of the project.
