@@ -7,3 +7,6 @@
 2/2/2017 - Played around with Unity and did tutorials 
 
 2/4/2017 - Researched the Unity VR package 
+
+
+2/5/2017 - Group meet to see where we are on research and to see what else needs to be looked at. 
